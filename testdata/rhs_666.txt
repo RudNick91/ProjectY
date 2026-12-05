@@ -1,0 +1,3 @@
+RHS-666 Jako klient chcę otrzymywać powiadomienia o statusie dostawy
+Generated: 2026-12-05T16:29:26.353Z
+Release: AutoRel-010
