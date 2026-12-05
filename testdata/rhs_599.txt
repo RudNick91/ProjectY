@@ -1,0 +1,3 @@
+RHS-599 Jako admin chcę planować publikację zmian w kalendarzu
+Generated: 2026-12-05T04:46:47.189Z
+Release: AutoRel-007
