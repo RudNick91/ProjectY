@@ -1,2 +1,4 @@
-KKA-C start (baza testow grupy C)
-2026-12-16T08:36:38.906Z0.27150827086673335
+RHS-765 Poprawka tylko na test
+
+(cherry picked from commit d65d11bea5dce9ab1b9a16a412153dfdb9dbaef5)
+2026-12-18T20:17:18.617Z0.11732634074144022
