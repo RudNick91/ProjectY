@@ -1,4 +1,4 @@
-RHS-813: poprawka produkcyjna
+RHS-814: druga poprawka
 
-(cherry picked from commit 4bd232b2be497ecd5e92884f23b9bb8a0a996b6a)
-2026-12-19T12:07:50.287Z0.13918593934027523
+(cherry picked from commit 97bbc08619301990f992616246eeb08c243105e1)
+2026-12-19T12:07:54.172Z0.17445900528064273
